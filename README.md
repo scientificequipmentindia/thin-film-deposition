@@ -24,7 +24,7 @@ Maintained by the applications engineering team at [Navson Technologies](https:/
 Surface contamination and poor wettability are the primary causes of pinholes and striations in solution-processed films. Follow this multi-stage cleaning sequence for ITO, FTO, glass, and silicon substrates prior to deposition:
 
 1. **Detergent Wash:** Gently scrub substrates with a lint-free swab in a 2% Hellmanex III (or mild alkaline detergent) deionized (DI) water solution.
-2. **Ultrasonic Bath Sequence:** Sonicate sequentially for **10–15 minutes** per solvent in an [ultrasonic cleaner](https://navsontech.com/):
+2. **Ultrasonic Bath Sequence:** Sonicate sequentially for **10–15 minutes** per solvent in an [ultrasonic cleaner](https://navsontech.com/ultra-sonic-cleaner-ntucl6/):
    * Deionized (DI) water (2x rinse)
    * Acetone (removes organic residues)
    * Isopropyl Alcohol / IPA (removes acetone residue and displaces moisture)
@@ -42,7 +42,7 @@ $$h \propto c \cdot \omega^{-1/2}$$
 *(Where $c$ is solution concentration/viscosity and $\omega$ is angular velocity in RPM).*
 
 ### Typical Starting Recipes by Material Class
-*Parameters below serve as baseline starting points for 1" × 1" to 6" substrates using programmable [research spin coaters](https://navsontech.com) with multi-step ramp control (such as the [NT12000 Series](https://navsontech.com)):*
+*Parameters below serve as baseline starting points for 1" × 1" to 6" substrates using programmable [research spin coaters](https://navsontech.com) with multi-step ramp control (such as the [NT12000 Series](https://navsontech.com/nt12000)):*
 
 | Material System | Step 1: Spread Phase | Step 2: Thinning Phase | Acceleration | Target Thickness | Key Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
